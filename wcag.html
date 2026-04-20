@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standardy WCAG - Dostępność cyfrowa</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+    <header class="sufit" role="banner">
+        <div class="header-content">
+            <h2>PRACA DYPLOMOWA INŻYNIERSKA</h2>
+            <nav role="navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="wcag.html" aria-current="page">Standardy WCAG</a></li>
+                    <li><a href="legal_acts.html">Akta Prawne</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="accessibility-menu-container">
+            <button id="accessibility-toggle-btn" class="acc-toggle-btn" aria-expanded="false"
+                aria-controls="accessibility-menu" aria-label="Otwórz menu dostępności">
+                <img src="WozekBialy.png" alt="" width="28" height="28" class="acc-icon-img">
+            </button>
+            <div id="accessibility-menu" class="accessibility-dropdown-menu hidden">
+                <button id="contrast-toggle" class="acc-btn" aria-label="Zmień kontrast">Kontrast</button>
+                <div class="font-size-controls">
+                    <button id="font-decrease" class="acc-btn font-btn" aria-label="Zmniejsz czcionkę">A-</button>
+                    <button id="font-normal" class="acc-btn font-btn" aria-label="Domyślna czcionka">A</button>
+                    <button id="font-increase" class="acc-btn font-btn" aria-label="Powiększ czcionkę">A+</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <main id="main-content" class="strona" role="main">
+            <section class="kontent">
+                <h1>Standardy WCAG</h1>
+                <p><strong>WCAG (Web Content Accessibility Guidelines)</strong> to zbiór międzynarodowych wytycznych,
+                    które określają, jak tworzyć serwisy internetowe dostępne dla każdego, w tym dla osób z
+                    niepełnosprawnościami.</p>
+
+                <h2>Wersje standardu</h2>
+                <p>Standard WCAG ewoluuje wraz z rozwojem technologii:</p>
+                <ul>
+                    <li><strong>WCAG 2.0 (2008)</strong>: Fundament dostępności, wciąż obowiązujący w wielu przepisach.
+                    </li>
+                    <li><strong>WCAG 2.1 (2018)</strong>: Rozszerzenie o wytyczne dla urządzeń mobilnych i osób
+                        słabowidzących. To aktualnie <strong>obowiązujący standard prawny w Polsce</strong>.</li>
+                    <li><strong>WCAG 2.2 (2023)</strong>: Najnowsza wersja, skupiająca się na ułatwieniach dla osób z
+                        niepełnosprawnościami poznawczymi i problemami ruchowymi (np. łatwiejsze uwierzytelnianie).</li>
+                </ul>
+
+                <h2>Poziomy zgodności</h2>
+                <p>Wytyczne WCAG są podzielone na trzy poziomy zaawansowania:</p>
+                <ul>
+                    <li><strong>Poziom A (Podstawowy)</strong>: Absolutne minimum. Jeśli strona nie spełnia tego
+                        poziomu, jest niedostępna dla wielu grup użytkowników. <br><em>Przykład: Dostępność wszystkich
+                            funkcji z klawiatury.</em></li>
+                    <li><strong>Poziom AA (Dobry)</strong>: Standard wymagany przez prawo (np. dla podmiotów
+                        publicznych). Zapewnia dostępność dla większości użytkowników. <br><em>Przykład: Odpowiedni
+                            kontrast kolorów, widoczny fokus.</em></li>
+                    <li><strong>Poziom AAA (Najwyższy)</strong>: Dedykowany specjalistycznym serwisom. Bardzo trudny do
+                        spełnienia w całości dla typowych stron. <br><em>Przykład: Tłumaczenie wszystkich materiałów
+                            wideo na język migowy.</em></li>
+                </ul>
+
+                <h2>4 Zasady WCAG (POUR) - Przykłady</h2>
+                <p>Aby strona była dostępna, musi spełniać cztery główne zasady:</p>
+
+                <h3>1. Postrzegalność (Perceivable)</h3>
+                <p>Użytkownik musi być w stanie odebrać treść zmysłami (wzrokiem, słuchem lub dotykiem).</p>
+                <ul>
+                    <li><strong>Tekst alternatywny dla grafik</strong>: Dzięki niemu osoby niewidome wiedzą, co jest na
+                        zdjęciu (czytnik ekranu to odczyta).</li>
+                    <li><strong>Napisy do filmów</strong>: Niezbędne dla osób niesłyszących.</li>
+                    <li><strong>Logiczna struktura</strong>: Używanie nagłówków (h1-h6) w odpowiedniej kolejności.</li>
+                </ul>
+
+                <h3>2. Funkcjonalność (Operable)</h3>
+                <p>Użytkownik musi być w stanie posługiwać się elementami interfejsu (np. menu, formularze).</p>
+                <ul>
+                    <li><strong>Dostępność z klawiatury</strong>: Każdy link i przycisk musi działać bez użycia myszki
+                        (samym klawiszem Tab i Enter).</li>
+                    <li><strong>Brak pułapek na klawiaturę</strong>: Użytkownik nie może "utknąć" w elemencie strony.
+                    </li>
+                    <li><strong>Wystarczający czas</strong>: Jeśli jest limit czasu na wykonanie akcji, użytkownik musi
+                        móc go wydłużyć.</li>
+                    <li><strong>Unikanie migających treści</strong>: Elementy migające częściej niż 3 razy na sekundę
+                        mogą wywołać atak padaczki.</li>
+                </ul>
+
+                <h3>3. Zrozumiałość (Understandable)</h3>
+                <p>Treść i sposób działania strony muszą być jasne i przewidywalne.</p>
+                <ul>
+                    <li><strong>Określenie języka strony (`lang="pl"`)</strong>: Pozwala czytnikom ekranu poprawnie
+                        czytać tekst (z polskim akcentem).</li>
+                    <li><strong>Spójna nawigacja</strong>: Menu powinno być w tym samym miejscu na każdej podstronie.
+                    </li>
+                    <li><strong>Pomoc przy błędach</strong>: Jeśli użytkownik źle wypełni formularz, powinien otrzymać
+                        jasny komunikat, co poprawić.</li>
+                </ul>
+
+                <h3>4. Solidność (Robust)</h3>
+                <p>Strona musi działać poprawnie na różnych urządzeniach i w różnych programach (w tym czytnikach
+                    ekranu).</p>
+                <ul>
+                    <li><strong>Poprawny kod HTML</strong>: Znaczniki muszą być dobrze domknięte i używane zgodnie z
+                        przeznaczeniem.</li>
+                    <li><strong>Wsparcie dla technologii asystujących</strong>: Stosowanie etykiet i ról ARIA tam, gdzie
+                        standardowy HTML nie wystarcza.</li>
+                </ul>
+
+                <h2>Więcej informacji</h2>
+                <p>Szczegółowy opis wszystkich wytycznych i kryteriów sukcesu:</p>
+                <p>
+                    <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener"
+                        class="button">Oficjalna dokumentacja WCAG (W3C) <span class="sr-only">(otwiera się w nowym oknie)</span></a>
+                </p>
+            </section>
+        </main>
+
+        <aside class="sidebar" role="complementary">
+            <div class="sidebar-content">
+                <h3>Przydatne linki</h3>
+                <ul>
+                    <li><a href="https://www.w3.org/Translations/WCAG21-pl/" target="_blank" rel="noopener">Wytyczne
+                            WCAG <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                    <li><a href="https://www.gov.pl/web/dostepnosc-cyfrowa" target="_blank" rel="noopener">Dostępność
+                            Cyfrowa w Polsce <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Praca Inżynierska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+    <script src="accessibility.js"></script>
+</body>
+
+</html>

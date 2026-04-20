@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Dostępność cyfrowa</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+    <header class="sufit" role="banner">
+        <div class="header-content">
+            <h2>PRACA DYPLOMOWA INŻYNIERSKA</h2>
+            <nav role="navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="wcag.html">Standardy WCAG</a></li>
+                    <li><a href="legal_acts.html">Akta Prawne</a></li>
+                    <li><a href="contact.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="accessibility-menu-container">
+            <button id="accessibility-toggle-btn" class="acc-toggle-btn" aria-expanded="false"
+                aria-controls="accessibility-menu" aria-label="Otwórz menu dostępności">
+                <img src="WozekBialy.png" alt="" width="28" height="28" class="acc-icon-img">
+            </button>
+            <div id="accessibility-menu" class="accessibility-dropdown-menu hidden">
+                <button id="contrast-toggle" class="acc-btn" aria-label="Zmień kontrast">Kontrast</button>
+                <div class="font-size-controls">
+                    <button id="font-decrease" class="acc-btn font-btn" aria-label="Zmniejsz czcionkę">A-</button>
+                    <button id="font-normal" class="acc-btn font-btn" aria-label="Domyślna czcionka">A</button>
+                    <button id="font-increase" class="acc-btn font-btn" aria-label="Powiększ czcionkę">A+</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <main id="main-content" class="strona" role="main">
+            <section class="kontent">
+                <h1>Kontakt</h1>
+                <p>Jeśli masz pytania dotyczące dostępności cyfrowej lub chcesz dowiedzieć się więcej o mojej pracy
+                    inżynierskiej, zapraszam do kontaktu!</p>
+
+                <h2>Dane kontaktowe</h2>
+                <div class="contact-info">
+                    <p><strong>Imię i nazwisko:</strong> Jan Kowalski</p>
+                    <p><strong>Adres e-mail:</strong> <a
+                            href="mailto:kontakt@dostepnosc-cyfrowa.pl">kontakt@dostepnosc-cyfrowa.pl</a></p>
+                    <p><strong>Telefon:</strong> <a href="tel:+48123456789">+48 123 456 789</a></p>
+                    <p><strong>Adres:</strong> ul. Fikcyjna 42, 00-001 Warszawa</p>
+                </div>
+
+                <h2>Formularz kontaktowy</h2>
+                <form action="#" method="get" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko (wymagane)</label>
+                        <input type="text" id="name" name="name" required aria-required="true" autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adres e-mail (wymagane)</label>
+                        <input type="email" id="email" name="email" required aria-required="true" autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Wiadomość (wymagane)</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="button">Wyślij wiadomość</button>
+                </form>
+            </section>
+        </main>
+
+        <aside class="sidebar" role="complementary">
+            <div class="sidebar-content">
+                <h3>Przydatne linki</h3>
+                <ul>
+                    <li><a href="https://www.w3.org/Translations/WCAG21-pl/" target="_blank" rel="noopener">Wytyczne
+                            WCAG <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                    <li><a href="https://www.gov.pl/web/dostepnosc-cyfrowa" target="_blank" rel="noopener">Dostępność
+                            Cyfrowa w Polsce <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Praca Inżynierska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+    <script src="accessibility.js"></script>
+</body>
+
+</html>

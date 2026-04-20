@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akta Prawne - Dostępność cyfrowa</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+    <header class="sufit" role="banner">
+        <div class="header-content">
+            <h2>PRACA DYPLOMOWA INŻYNIERSKA</h2>
+            <nav role="navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="wcag.html">Standardy WCAG</a></li>
+                    <li><a href="legal_acts.html" aria-current="page">Akta Prawne</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="accessibility-menu-container">
+            <button id="accessibility-toggle-btn" class="acc-toggle-btn" aria-expanded="false"
+                aria-controls="accessibility-menu" aria-label="Otwórz menu dostępności">
+                <img src="WozekBialy.png" alt="" width="28" height="28" class="acc-icon-img">
+            </button>
+            <div id="accessibility-menu" class="accessibility-dropdown-menu hidden">
+                <button id="contrast-toggle" class="acc-btn" aria-label="Zmień kontrast">Kontrast</button>
+                <div class="font-size-controls">
+                    <button id="font-decrease" class="acc-btn font-btn" aria-label="Zmniejsz czcionkę">A-</button>
+                    <button id="font-normal" class="acc-btn font-btn" aria-label="Domyślna czcionka">A</button>
+                    <button id="font-increase" class="acc-btn font-btn" aria-label="Powiększ czcionkę">A+</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <main id="main-content" class="strona" role="main">
+            <section class="kontent">
+                <h1>Polskie Akta Prawne</h1>
+                <p>W Polsce kwestie dostępności cyfrowej regulują przede wszystkim dwie kluczowe ustawy, które wdrażają
+                    dyrektywy unijne. Mają one na celu zapewnienie, by serwisy publiczne były dostępne dla wszystkich
+                    obywateli,
+                    niezależnie od ich niepełnosprawności.</p>
+
+                <h2>1. Ustawa o dostępności cyfrowej</h2>
+                <p><strong>Ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji
+                        mobilnych podmiotów publicznych</strong></p>
+                <p>Ustawa ta jest najważniejszym aktem prawnym dla twórców stron internetowych sektora publicznego.
+                    Zobowiązuje ona do zgodności ze standardem <strong>WCAG 2.1 na poziomie AA</strong>.</p>
+
+                <h3>Kogo dotyczy ustawa?</h3>
+                <ul>
+                    <li>Jednostki sektora finansów publicznych (urzędy, sądy, szkoły, uczelnie).</li>
+                    <li>Państwowe instytuty badawcze.</li>
+                    <li>Podmioty lecznicze (szpitale, przychodnie publiczne).</li>
+                    <li>Organizacje pozarządowe (NGO) działające na rzecz ochrony zdrowia, osób niepełnosprawnych lub
+                        seniorów.</li>
+                </ul>
+
+                <h3>Deklaracja Dostępności</h3>
+                <p>Każdy podmiot publiczny musi opublikować na swojej stronie <strong>Deklarację Dostępności</strong>.
+                    Jest to specjalny dokument, który musi zawierać:</p>
+                <ul>
+                    <li>Status zgodności z ustawą (zgodna, częściowo zgodna, niezgodna).</li>
+                    <li>Datę publikacji i ostatniej aktualizacji strony.</li>
+                    <li>Opis niedostępnych elementów i uzasadnienie braku dostępności.</li>
+                    <li>Dane kontaktowe osoby odpowiedzialnej za dostępność.</li>
+                    <li>Informację o możliwości złożenia skargi.</li>
+                </ul>
+
+                <h3>Kary i sankcje</h3>
+                <p>Za brak przestrzegania przepisów grożą kary finansowe nakładane przez Ministra Cyfryzacji:</p>
+                <ul>
+                    <li><strong>Do 10 000 zł</strong> za uporczywe niezapewnianie dostępności cyfrowej strony lub
+                        aplikacji.</li>
+                    <li><strong>Do 5 000 zł</strong> za brak sporządzenia i publikacji Deklaracji Dostępności lub brak
+                        wymaganych w niej elementów.</li>
+                </ul>
+
+                <h2>2. Ustawa o zapewnianiu dostępności</h2>
+                <p><strong>Ustawa z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi
+                        potrzebami</strong></p>
+                <p>Ten akt prawny ma szerszy zasięg i dotyczy dostępności w trzech obszarach: architektonicznej,
+                    cyfrowej oraz informacyjno-komunikacyjnej.</p>
+
+                <h3>Koordynator ds. dostępności</h3>
+                <p>Na mocy tej ustawy, każdy organ władzy publicznej ma obowiązek wyznaczyć co najmniej jedną osobę
+                    pełniącą funkcję koordynatora do spraw dostępności. Do zadań takiej osoby należy wspieranie osób ze
+                    szczególnymi potrzebami oraz monitorowanie wdrażania dostępności w instytucji.</p>
+
+                <h2>Więcej informacji</h2>
+                <p>Pełne teksty ustaw w Internetowym Systemie Aktów Prawnych (ISAP):</p>
+                <ul>
+                    <li><a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000848" target="_blank"
+                            rel="noopener">Ustawa z dnia 4 kwietnia 2019 r. (Dostępność Cyfrowa) <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                    <li><a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001696" target="_blank"
+                            rel="noopener">Ustawa z dnia 19 lipca 2019 r. (Osoby ze Szczególnymi Potrzebami) <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="sidebar" role="complementary">
+            <div class="sidebar-content">
+                <h3>Przydatne linki</h3>
+                <ul>
+                    <li><a href="https://www.w3.org/Translations/WCAG21-pl/" target="_blank" rel="noopener">Wytyczne
+                            WCAG <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                    <li><a href="https://www.gov.pl/web/dostepnosc-cyfrowa" target="_blank" rel="noopener">Dostępność
+                            Cyfrowa w Polsce <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Praca Inżynierska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+    <script src="accessibility.js"></script>
+</body>
+
+</html>

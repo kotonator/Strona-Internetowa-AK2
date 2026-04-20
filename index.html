@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dostępność cyfrowa</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+    <header class="sufit" role="banner">
+        <div class="header-content">
+            <h2>PRACA DYPLOMOWA INŻYNIERSKA</h2>
+            <nav role="navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="wcag.html">Standardy WCAG</a></li>
+                    <li><a href="legal_acts.html">Akta Prawne</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="accessibility-menu-container">
+            <button id="accessibility-toggle-btn" class="acc-toggle-btn" aria-expanded="false"
+                aria-controls="accessibility-menu" aria-label="Otwórz menu dostępności">
+                <img src="WozekBialy.png" alt="" width="28" height="28" class="acc-icon-img">
+            </button>
+            <div id="accessibility-menu" class="accessibility-dropdown-menu hidden">
+                <button id="contrast-toggle" class="acc-btn" aria-label="Zmień kontrast">Kontrast</button>
+                <div class="font-size-controls">
+                    <button id="font-decrease" class="acc-btn font-btn" aria-label="Zmniejsz czcionkę">A-</button>
+                    <button id="font-normal" class="acc-btn font-btn" aria-label="Domyślna czcionka">A</button>
+                    <button id="font-increase" class="acc-btn font-btn" aria-label="Powiększ czcionkę">A+</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <main id="main-content" class="strona main-grid" role="main">
+            <section class="hero-section hero-section-stacked">
+                <header class="hero-header">
+                    <h1>Czym jest dostępność cyfrowa?</h1>
+                </header>
+                <div class="hero-visual hero-visual-full">
+                    <img src="dostepnosc.jpg"
+                        alt="Ilustracja o dostępności cyfrowej: trzy osoby z różnymi niepełnosprawnościami korzystają z laptopa i smartfona, otoczone ikonami dostępności (czytnik ekranu, napisy, powiększanie tekstu, Braille, język migowy) na tle dużego ekranu z symbolem uniwersalnej dostępności i napisem „Dostępność cyfrowa”"
+                        title="Ilustracja o dostępności cyfrowej: trzy osoby z różnymi niepełnosprawnościami korzystają z laptopa i smartfona, otoczone ikonami dostępności (czytnik ekranu, napisy, powiększanie tekstu, Braille, język migowy) na tle dużego ekranu z symbolem uniwersalnej dostępności i napisem „Dostępność cyfrowa”"
+                        class="hero-image-modern">
+                </div>
+                <div class="hero-text hero-text-centered">
+                    <p class="lead">Dostępność cyfrowa to projektowanie usług internetowych, oprogramowania, czy urządzeń w taki sposób, aby były one w pełni użyteczne dla osób z różnymi stadiami niepełnosprawności oraz wszelkimi problemami na tle zdrowotnym.</p>
+                    <p>Internet stworzono z zamysłem tego, że każdy użytkownik będzie mógł w równym stopniu korzystać z jego zasobów. Dlatego każdy twórca cyfrowy powinien przestrzegać reguł, które pozwalają na bezproblemową percepcję, obsługę czytnikami ekranu, czy łatwą nawigację przy pomocy samej klawiatury.</p>
+                    <a href="#why-important" class="button primary-btn">Dowiedz się więcej</a>
+                </div>
+            </section>
+
+            <div class="cards-grid">
+                <section id="why-important" class="info-card fade-in">
+                    <div class="card-icon">💡</div>
+                    <h2>Dlaczego to ważne</h2>
+                    <p>Miliony osób na całym świecie żyją z jakąś formą niepełnosprawności. Wykluczenie ich z cyfrowej przestrzeni to pozbawienie dostępu do podstawowych usług, edukacji i informacji publicznej.</p>
+                    <p>Wdrożenie dostępności przynosi też zyski biznesowe: powiększa zasięg odbiorców, poprawia wskaźniki użyteczności strony (UX) i wyniki w wyszukiwarkach (SEO). W Polsce to również wymóg narzucony prawnie szczególnie na podmioty publiczne.</p>
+                </section>
+
+                <section class="info-card fade-in delay-1">
+                    <div class="card-icon">⚖️</div>
+                    <h2>Najważniejsze zasady (skrót)</h2>
+                    <p>Zgodnie ze standardami WCAG, dostępna strona musi opierać się na czterech filarach (POUK):</p>
+                    <ul class="styled-list">
+                        <li><strong>Postrzegalność:</strong> Zapewnij m.in. tekst zastępczy (ALT) dla zdjęć i odpowiedni kontrast kolorów.</li>
+                        <li><strong>Funkcjonalność:</strong> Każdy element strony musi być obsługiwany za pomocą klawiatury (bez musu używania myszy).</li>
+                        <li><strong>Zrozumiałość:</strong> Treść powinna być przewidywalna i wolna od mylących sformułowań.</li>
+                        <li><strong>Kompatybilność:</strong> Strona musi działać z programami asystującymi jak czytniki ekranu.</li>
+                    </ul>
+                </section>
+
+                <section class="info-card fade-in delay-2">
+                    <div class="card-icon">🛠️</div>
+                    <h2>Narzędzia i testowanie</h2>
+                    <p>Aby mieć pewność, że serwis jest dostępny, stosuj narzędzia analityczne oraz testy manualne:</p>
+                    <ul class="styled-list">
+                        <li><strong>Audyty automatyczne:</strong> Użyj Lighthouse, WAVE lub Axe, aby szybko wyłapać ubytki w kodzie HTML i braki w atrybutach ARIA.</li>
+                        <li><strong>Czytniki ekranu:</strong> Przetestuj darmowe oprogramowanie typu NVDA lub VoiceOver, by usłyszeć swoją stronę.</li>
+                        <li><strong>Nawigacja bez myszy:</strong> Upewnij się, że cały serwis przejdziesz przy użyciu samego przycisku <code>TAB</code> i <code>ENTER</code>.</li>
+                    </ul>
+                </section>
+            </div>
+        </main>
+
+        <aside class="sidebar" role="complementary">
+            <div class="sidebar-content">
+                <h3>Przydatne linki</h3>
+                <ul>
+                    <li><a href="https://www.w3.org/Translations/WCAG21-pl/" target="_blank" rel="noopener">Wytyczne
+                            WCAG <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                    <li><a href="https://www.gov.pl/web/dostepnosc-cyfrowa" target="_blank" rel="noopener">Dostępność
+                            Cyfrowa w Polsce <span class="sr-only">(otwiera się w nowym oknie)</span></a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Praca Inżynierska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+    <script src="accessibility.js"></script>
+</body>
+
+</html>
